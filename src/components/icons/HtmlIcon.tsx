@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const Component = (props: SVGProps<SVGSVGElement>) => <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 120 120" {...props}><g xmlns="http://www.w3.org/2000/svg"><path fill="#E44F26" d="M22.133 102 13.706 7.5h92.588l-8.438 94.49-37.912 10.51z" /><path fill="#F1662A" d="m60 104.47 30.637-8.5 7.208-80.74H60z" /><path fill="#EBEBEB" d="M60 50.28H44.662l-1.057-11.87H60V26.82H30.938l.277 3.11 2.846 31.94H60zm0 30.1-.052.01-12.908-3.48-.825-9.24H34.579l1.624 18.19 23.745 6.59.052-.01z" /><path fill="#fff" d="M59.959 50.28v11.59h14.272L72.889 76.9l-12.93 3.49v12.06l23.763-6.59.173-1.96 2.722-30.51.285-3.11zm0-23.46v11.59h27.997l.233-2.6.528-5.88.278-3.11z" /></g></svg>;
+export default Component;
