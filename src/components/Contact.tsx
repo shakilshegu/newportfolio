@@ -1,9 +1,17 @@
 import React from "react";
 
+const CONTACT_EMAIL = "shakil.skl.contact@gmail.com";
+
 const Contact: React.FC = () => {
-  const handleSubmit = ()=> {
-    // Here you can handle sending form data via EmailJS, API, etc.
-    console.log("Form submitted");
+  // No backend here: open the visitor's mail app with the message filled in.
+  const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    const data = new FormData(event.currentTarget);
+    const subject = encodeURIComponent("Message from your portfolio");
+    const body = encodeURIComponent(
+      `${data.get("message")}\n\nReply to: ${data.get("email")}`
+    );
+    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
   };
 
   return (
@@ -17,7 +25,7 @@ const Contact: React.FC = () => {
           Get in <span className="text-[#00d8ff]">Touch</span>
         </h2>
         <p className="font-['Poppins'] text-lg text-[#a7a7a7] mb-12 max-w-2xl mx-auto">
-          Have a question or want to work together? Fill out the form and I’ll get back to you as soon as possible.
+          Have a question about my work? Write your message here and it will open in your email app, ready to send.
         </p>
 
         {/* Form */}
@@ -35,6 +43,7 @@ const Contact: React.FC = () => {
             </label>
             <input
               id="email"
+              name="email"
               type="email"
               placeholder="Enter your email"
               className="w-full p-4 rounded-lg bg-[#0d0d0d] border border-[#2a2a2a] text-[#d9d9d9] placeholder-[#777] focus:outline-none focus:border-[#00d8ff]"
@@ -52,6 +61,7 @@ const Contact: React.FC = () => {
             </label>
             <textarea
               id="message"
+              name="message"
               placeholder="Write your message..."
               rows={5}
               className="w-full p-4 rounded-lg bg-[#0d0d0d] border border-[#2a2a2a] text-[#d9d9d9] placeholder-[#777] focus:outline-none focus:border-[#00d8ff]"
@@ -64,7 +74,7 @@ const Contact: React.FC = () => {
             type="submit"
             className="w-full py-4 bg-gradient-to-r from-[#00d8ff] to-[#cd6799] text-white font-semibold rounded-lg shadow-lg hover:opacity-90 transition"
           >
-            Send Message
+            Open in Email
           </button>
         </form>
       </div>

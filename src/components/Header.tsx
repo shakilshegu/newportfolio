@@ -1,6 +1,5 @@
 import LogoIcon from './icons/LogoIcon';
 import GitHubIcon from './icons/GitHubIcon';
-import TwitterIcon from './icons/TwitterIcon';
 import LinkedInIcon from './icons/LinkedInIcon';
 
 const Header = () => {
@@ -29,10 +28,10 @@ const Header = () => {
               Home
             </button>
             <button
-              onClick={() => scrollToSection('about')}
+              onClick={() => scrollToSection('experience')}
               className="text-[#a7a7a7] hover:text-white transition-colors duration-200 font-['DM_Sans'] text-xl font-medium"
             >
-              About
+              Experience
             </button>
             <button
               onClick={() => scrollToSection('tech-stack')}
@@ -58,6 +57,7 @@ const Header = () => {
           <div className="flex items-center space-x-4">
             <a
               href="https://github.com/shakilshegu"
+              aria-label="GitHub"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#a7a7a7] hover:text-white transition-colors duration-200"
@@ -65,15 +65,8 @@ const Header = () => {
               <GitHubIcon width={30} height={29} />
             </a>
             <a
-              href="https://twitter.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-[#a7a7a7] hover:text-white transition-colors duration-200"
-            >
-              <TwitterIcon width={30} height={30} />
-            </a>
-            <a
               href="https://www.linkedin.com/in/mushakil/"
+              aria-label="LinkedIn"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#a7a7a7] hover:text-white transition-colors duration-200"

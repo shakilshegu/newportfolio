@@ -1,6 +1,5 @@
 import LogoIcon from './icons/LogoIcon';
 import GitHubIcon from './icons/GitHubIcon';
-import TwitterIcon from './icons/TwitterIcon';
 import LinkedInIcon from './icons/LinkedInIcon';
 
 const Footer = () => {
@@ -12,7 +11,7 @@ const Footer = () => {
   };
 
   return (
-    <footer id="contact" className="bg-[#191919] py-16">
+    <footer className="bg-[#191919] py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Main Footer Content */}
         <div className="flex flex-col md:flex-row items-center justify-between mb-8">
@@ -24,16 +23,16 @@ const Footer = () => {
           {/* Contact Info */}
           <div className="flex flex-col md:flex-row items-center gap-6 mb-6 md:mb-0">
             <a
-              href="tel:+911234509876"
+              href="tel:+919188856327"
               className="text-[#a7a7a7] hover:text-white transition-colors duration-200 font-['DM_Sans'] text-lg"
             >
-              +91 9544681968
+              +91 9188856327
             </a>
             <a
-              href="mailto:afterwizeai@gmail.com"
+              href="mailto:shakil.skl.contact@gmail.com"
               className="text-[#a7a7a7] hover:text-white transition-colors duration-200 font-['DM_Sans'] text-lg"
             >
-              shakilwork777@gmail.com
+              shakil.skl.contact@gmail.com
             </a>
           </div>
 
@@ -41,6 +40,7 @@ const Footer = () => {
           <div className="flex items-center space-x-4">
             <a
               href="https://github.com/shakilshegu"
+              aria-label="GitHub"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#a7a7a7] hover:text-white transition-colors duration-200"
@@ -48,15 +48,8 @@ const Footer = () => {
               <GitHubIcon width={30} height={29} />
             </a>
             <a
-              href="https://twitter.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-[#a7a7a7] hover:text-white transition-colors duration-200"
-            >
-              <TwitterIcon width={30} height={30} />
-            </a>
-            <a
               href="https://www.linkedin.com/in/mushakil/"
+              aria-label="LinkedIn"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#a7a7a7] hover:text-white transition-colors duration-200"
@@ -80,10 +73,10 @@ const Footer = () => {
               Home
             </button>
             <button
-              onClick={() => scrollToSection('about')}
+              onClick={() => scrollToSection('experience')}
               className="text-[#a7a7a7] hover:text-white transition-colors duration-200 font-['DM_Sans'] text-lg"
             >
-              About
+              Experience
             </button>
             <button
               onClick={() => scrollToSection('tech-stack')}

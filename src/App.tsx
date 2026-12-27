@@ -1,6 +1,7 @@
 import Header from './components/Header';
 import Hero from './components/Hero';
 import TechStack from './components/TechStack';
+import Experience from './components/Experience';
 import Projects from './components/Projects';
 import Footer from './components/Footer';
 import Contact from './components/Contact';
@@ -11,6 +12,7 @@ function App() {
       <Header />
       <main>
         <Hero />
+        <Experience />
         <TechStack />
         <Projects />
         <Contact/>

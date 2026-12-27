@@ -11,28 +11,25 @@ const Hero = () => {
               <span className="text-[#00d8ff]">MUHAMMED SHAKIL</span>
             </h1>
 
-            <h2 className="font-['Poppins'] text-xl text-[#a7a7a7] mb-8 leading-relaxed">
-              MERN Stack Developer | <span className="text-[#00d8ff]">3+</span> Years Building Scalable Web Apps with{" "}
-              <span className="text-[#00d8ff]">React</span>,{" "}
-              <span className="text-[#00d8ff]">Next.js</span>,{" "}
-              <span className="text-[#00d8ff]">Node.js</span> &{" "}
-              <span className="text-[#00d8ff]">MongoDB</span> | Helping
-              Businesses Launch Fast, High-Performance Digital Products
+            <h2 className="font-['Poppins'] text-2xl font-medium text-[#d9d9d9] mb-6">
+              Full Stack Developer
             </h2>
 
-            <p className="font-['Poppins'] text-lg text-[#a7a7a7] mb-10 leading-relaxed">
-              I specialize in delivering responsive, high-performance web
-              applications tailored to business needs. From startups to
-              enterprises, I help bring ideas to life through clean code and
-              scalable solutions.
+            <p className="font-['Poppins'] text-lg text-[#a7a7a7] mb-6 leading-relaxed">
+              Around <span className="text-[#00d8ff]">5 years</span> building
+              and maintaining production e-commerce, fintech and health
+              platforms with <span className="text-[#00d8ff]">React</span>,{" "}
+              <span className="text-[#00d8ff]">Next.js</span>,{" "}
+              <span className="text-[#00d8ff]">Node.js</span>,{" "}
+              <span className="text-[#00d8ff]">TypeScript</span> and{" "}
+              <span className="text-[#00d8ff]">PostgreSQL</span>.
             </p>
 
-            <div className="mb-10 flex items-center gap-12">
-              <div className="text-center">
-                <div className="text-2xl font-bold text-[#00d8ff]">3+</div>
-                <div className="text-sm text-[#a7a7a7]">Years Experience</div>
-              </div>
-            </div>
+            <p className="font-['Poppins'] text-lg text-[#a7a7a7] mb-10 leading-relaxed">
+              I speed up slow applications and deliver dashboards, payments and
+              secure sign-in. I have worked remotely with teams in the UAE and
+              Hong Kong.
+            </p>
           </div>
 
           {/* Right Profile Image */}
@@ -41,7 +38,7 @@ const Hero = () => {
               <div className="gradient-border-inner rounded-full overflow-hidden w-[350px] h-[350px]">
                 <img
                   src="/images/Profile.jpg"
-                  alt="Pavan MG - Web Developer"
+                  alt="Muhammed Shakil"
                   className="w-full h-full object-cover"
                 />
               </div>
